@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "stats": {
+      "command": "bash",
+      "args": ["${PLUGIN_ROOT}/bin/agy-stats-mcp", "--data-dir=${PLUGIN_DATA}"],
+      "env": {
+        "AGY_STATS_APP_HTML": "${PLUGIN_ROOT}/dist/app.html"
+      }
+    }
+  }
+}

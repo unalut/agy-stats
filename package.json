@@ -1,0 +1,57 @@
+{
+  "name": "agy-stats",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "100% local, strictly read-only Antigravity usage statistics MCP App plugin.",
+  "license": "GPL-3.0-only",
+  "author": {
+    "name": "Utku Ünal / SUMA Berlin",
+    "url": "https://www.sumaberlin.de"
+  },
+  "homepage": "https://github.com/unalut/agy-stats#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unalut/agy-stats.git"
+  },
+  "bugs": {
+    "url": "https://github.com/unalut/agy-stats/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/unalut"
+  },
+  "keywords": [
+    "antigravity",
+    "mcp",
+    "mcp-app",
+    "plugin",
+    "usage-statistics",
+    "analytics",
+    "tokens",
+    "local-first",
+    "privacy"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --no-warnings --test test/*.test.mjs",
+    "preview": "node --no-warnings src/server/preview-server.mjs",
+    "start:mcp": "node --no-warnings src/server/mcp-server.mjs",
+    "export-history": "node --no-warnings src/server/import-history.mjs export",
+    "import-history": "node --no-warnings src/server/import-history.mjs import"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.2.0"
+  }
+}

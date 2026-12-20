@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+resolve_node() {
+  if command -v node >/dev/null 2>&1; then
+    command -v node
+    return 0
+  fi
+  for candidate in /opt/homebrew/bin/node /usr/local/bin/node; do
+    if [ -x "$candidate" ]; then
+      printf '%s\n' "$candidate"
+      return 0
+    fi
+  done
+  if [ -d "$HOME/.nvm/versions/node" ]; then
+    local nvm_node
+    nvm_node=$(ls -d "$HOME/.nvm/versions/node"/v2*/bin/node 2>/dev/null | sort -V | tail -n 1 || true)
+    if [ -n "$nvm_node" ] && [ -x "$nvm_node" ]; then
+      printf '%s\n' "$nvm_node"
+      return 0
+    fi
+  fi
+  echo "agy-stats-mcp: node executable not found" >&2
+  exit 1
+}
+
+NODE_BIN="$(resolve_node)"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec "$NODE_BIN" --no-warnings "$SCRIPT_DIR/../src/server/mcp-server.mjs" "$@"

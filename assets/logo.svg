@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="agyStatsGrad" x1="16" y1="108" x2="112" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4E8CFF"/>
+      <stop offset="55%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#D96570"/>
+    </linearGradient>
+    <linearGradient id="agyBar1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#4E8CFF"/>
+    </linearGradient>
+    <linearGradient id="agyBar2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4E8CFF"/>
+      <stop offset="100%" stop-color="#7C6BF2"/>
+    </linearGradient>
+    <linearGradient id="agyBar3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#7C6BF2"/>
+    </linearGradient>
+    <linearGradient id="agyBar4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D96570"/>
+      <stop offset="100%" stop-color="#9B72CB"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="70" width="18" height="38" rx="6" fill="url(#agyBar1)"/>
+  <rect x="42" y="46" width="18" height="62" rx="6" fill="url(#agyBar2)"/>
+  <rect x="66" y="22" width="18" height="86" rx="6" fill="url(#agyBar3)"/>
+  <rect x="90" y="50" width="18" height="58" rx="6" fill="url(#agyBar4)"/>
+  <rect x="18" y="113" width="90" height="4" rx="2" fill="url(#agyStatsGrad)" fill-opacity="0.55"/>
+</svg>

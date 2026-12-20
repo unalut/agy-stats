@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Local environment & personal telemetry exports/caches
+.env
+.env.*
+history-archive*.json
+scan-cache.json
+preferences.json
+*.backup-*.json
+
+# Editor directories
+.vscode/
+.idea/

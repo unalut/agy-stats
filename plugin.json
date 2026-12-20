@@ -1,0 +1,17 @@
+{
+  "name": "agy-stats",
+  "displayName": "AGY Stats",
+  "version": "1.0.0",
+  "description": "100% local, strictly read-only Antigravity usage statistics dashboard with daily activity, token composition, efficiency metrics, model/project breakdowns, and estimated public API-equivalent cost in the left sidebar.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Utku Ünal / SUMA Berlin",
+    "url": "https://www.sumaberlin.de"
+  },
+  "homepage": "https://github.com/unalut/agy-stats",
+  "suggestedPrompts": [
+    "Open my Antigravity usage statistics",
+    "Show my token consumption and cache hit rate over the last 7 days",
+    "Summarize my most used models this month"
+  ]
+}
